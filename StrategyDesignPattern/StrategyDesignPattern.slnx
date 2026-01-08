@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="FirstStrategyExample/FirstStrategyExample.csproj" />
+  <Project Path="PaymentProcessingStrategy/PaymentProcessingStrategy.csproj" />
+</Solution>
